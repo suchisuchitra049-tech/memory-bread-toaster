@@ -22,7 +22,5 @@ The Memory Bread Toaster imagines a smart toaster that transforms ordinary toast
 To transform an ordinary kitchen appliance into a creative gadget that connects technology, memories, and everyday life.
 
 ## 👩‍💻 Created By
-**[Your Name]**
+suchithra
 
----
-*Every toast tells a story. Every memory deserves to stay.*
